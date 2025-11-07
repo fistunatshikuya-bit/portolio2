@@ -1,0 +1,44 @@
+body {
+    background: linear-gradient(skyblue, deeppink);
+    background-attachment: fixed;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    font-size: 8em;
+    text-align: center;
+    
+}
+
+#box1 {
+    background-color: lightcoral;
+    background-image: url(téléchargement.gif);
+    background-size: cover;
+    background-position: center;
+    
+}
+#box2 {
+    background-color: lightseagreen;
+    background-image: url(Geisha.gif);
+    background-size: cover;
+    background-position: center;
+   
+}
+#box3 {
+    background-color: lightgoldenrodyellow;
+    background-image: url(water\ hashira.gif);
+    background-size: cover;
+    background-position: center;
+}
+#box4 {
+    background-color: lightpink;
+    background-image: url(téléchargement\ \(1\).gif);
+    background-size: cover;
+    background-position: center;
+}
+.container {
+    display: flex;
+    gap: 20px;
+}
